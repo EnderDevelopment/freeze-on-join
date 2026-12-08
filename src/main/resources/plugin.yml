@@ -1,0 +1,13 @@
+name: FreezeStart
+version: 1.0.0
+main: com.enderdevelopment.plugin.Main
+api-version: "1.21"
+commands:
+  start:
+    description: Unfreezes all players and shows the start title.
+    usage: /start
+    permission: freezestart.start
+permissions:
+  freezestart.start:
+    description: Allows running /start to unfreeze everyone.
+    default: op
